@@ -499,7 +499,7 @@ const DEMO_PRICING = {
     const title = $("#hero-title");
 
     // Hide hero parts right away so they don't flash before animating
-    gsap.set([title, ".hero .label", ".hero .lead", ".hero .actions", ".hero-photo", ".glass-pos", ".chips li"], { autoAlpha: 0 });
+    gsap.set([title, ".hero .label", ".hero .lead", ".hero .actions", ".hero .trust-line", ".hero-photo", ".glass-pos", ".chips li"], { autoAlpha: 0 });
 
     // Wait for the web font (max ~1.2s) so line breaks are measured correctly
     const fontsReady = Promise.race([
@@ -519,7 +519,7 @@ const DEMO_PRICING = {
           onComplete: () => { title.innerHTML = T("hero.title"); } // restore normal text (in the current language)
         }, "-=0.35")
         .fromTo(".hero-photo", { autoAlpha: 0, scale: 0.96 }, { autoAlpha: 1, scale: 1, duration: 1.1 }, 0.1)
-        .fromTo([".hero .lead", ".hero .actions"], { autoAlpha: 0, y: 18 }, { autoAlpha: 1, y: 0, duration: 0.7, stagger: 0.1 }, "-=0.6")
+        .fromTo([".hero .lead", ".hero .actions", ".hero .trust-line"], { autoAlpha: 0, y: 18 }, { autoAlpha: 1, y: 0, duration: 0.7, stagger: 0.1 }, "-=0.6")
         .fromTo(".glass-pos", { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: 0.8, stagger: 0.15 }, "-=0.5")
         .fromTo(".chips li", { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: 0.4, stagger: 0.04 }, "-=0.5");
 

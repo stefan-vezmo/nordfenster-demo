@@ -276,6 +276,25 @@ button { font: inherit; color: inherit; }
   margin-top: 26px;
 }
 
+/* Small reassurance line under the hero buttons */
+.trust-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+.trust-line::before {
+  content: "";
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
 /* Lines created by the headline animation (see script.js) */
 .line { display: block; overflow: hidden; padding-bottom: 0.1em; margin-bottom: -0.1em; }
 .line-inner { display: block; }
