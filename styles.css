@@ -665,6 +665,27 @@ button { font: inherit; color: inherit; }
   white-space: nowrap;
 }
 .range-hint { margin-top: 4px; font-size: 14px; color: var(--on-dark-soft); }
+.measure-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 10px;
+  padding: 5px 11px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent-on-dark);
+  background: rgba(127, 207, 179, 0.1);
+  border: 1px solid var(--on-dark-line);
+  border-radius: 999px;
+}
+.measure-badge::before {
+  content: "";
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-on-dark);
+}
 
 .summary-list {
   display: grid;
